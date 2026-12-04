@@ -4,19 +4,19 @@ FoodieHub is a full-stack web application that allows customers to explore food 
 
 ## 🚀 Technologies Used
 
-**Frontend**
+### Frontend
 - React.js
 - JavaScript
 - HTML
 - CSS
 
-**Backend**
+### Backend
 - Java
 - Spring Boot
 - Spring Data JPA
 - REST API
 
-**Database**
+### Database
 - MySQL
 
 ## ✨ Features
@@ -34,26 +34,50 @@ FoodieHub is a full-stack web application that allows customers to explore food 
 
 ## 📂 Project Structure
 
-- `src/` – React frontend
-- `public/` – Public assets
-- `backend/` – Spring Boot backend
+```text
+FoodieHub
+│
+├── backend
+│   └── foodiehub
+│       └── foodiehub
+│           ├── src
+│           ├── pom.xml
+│           └── mvnw
+│
+├── public
+├── src
+│   ├── App.jsx
+│   ├── App.css
+│   └── AdminDashboard.jsx
+│
+├── package.json
+├── package-lock.json
+├── index.html
+└── README.md
+```
 
-## ▶️ How to Run
+## ▶️ How to Run the Project
 
-### Frontend
+### 1. Frontend Setup
+
+Open the project folder in VS Code and run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-### Backend
+### 2. Backend Setup
 
-Open the backend folder in Spring Tool Suite or Eclipse and run the main Spring Boot application.
+- Open the backend project in Spring Tool Suite (STS) or Eclipse.
+- Configure the MySQL database connection.
+- Run `FoodiehubApplication.java` as a Spring Boot application.
 
-### Database
+### 3. Database Setup
 
-Create a MySQL database named `foodiehub` and configure the database connection in `application.properties`.
+- Open MySQL Workbench.
+- Create a database named `foodiehub`.
+- Configure the database username and password in `application.properties`.
 
 ## 👩‍💻 Developed By
 
@@ -61,3 +85,6 @@ Create a MySQL database named `foodiehub` and configure the database connection 
 - Manasa
 - M. Rishika
 
+## 📌 Project Type
+
+Full Stack Web Development Project
