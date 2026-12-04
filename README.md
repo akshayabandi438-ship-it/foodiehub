@@ -1,16 +1,63 @@
-# React + Vite
+# 🍽️ FoodieHub – Online Food Ordering System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FoodieHub is a full-stack web application that allows customers to explore food items, add food to their cart, place orders, and track their orders.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Frontend**
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-## React Compiler
+**Backend**
+- Java
+- Spring Boot
+- Spring Data JPA
+- REST API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Database**
+- MySQL
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User-friendly welcome page
+- Browse food items
+- Food categories
+- Search food items
+- Add items to cart
+- Place food orders
+- View order history
+- Admin dashboard
+- Update order status
+- Customer ratings
+
+## 📂 Project Structure
+
+- `src/` – React frontend
+- `public/` – Public assets
+- `backend/` – Spring Boot backend
+
+## ▶️ How to Run
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+### Backend
+
+Open the backend folder in Spring Tool Suite or Eclipse and run the main Spring Boot application.
+
+### Database
+
+Create a MySQL database named `foodiehub` and configure the database connection in `application.properties`.
+
+## 👩‍💻 Developed By
+
+- B. Akshaya
+- Manasa
+- M. Rishika
+
